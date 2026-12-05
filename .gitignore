@@ -1,0 +1,36 @@
+.idea/
+.vscode/
+.env.local
+.workbuddy-ai/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 本地模型权重（体积大，启动时自动加载）
+backend/models/
+
+# LangGraph 本地运行状态（检查点、线程数据）
+.langgraph_api/
+
+# 本地临时测试脚本
+bk_test/
+
+# 本地学习 / 迁移规划资料（不属于项目源码）
+learn_async/
+learn_langgraph/
+review/
+understant_sse/
+a.py
+demo9_agent类型_react02.py
+需要补足的内容/
+
+# 个人简历材料
+*简历项目介绍.md
+*.docx
+流式接口响应测速.html

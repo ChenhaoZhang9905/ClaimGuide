@@ -1,0 +1,10 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "qa": "./backend/agents/qa/graph.py:qa_graph",
+    "claim_review": "./backend/agents/claim_review/graph.py:claim_review_graph",
+    "adjudication": "./backend/agents/adjudication/graph.py:adjudication_graph",
+    "guidance": "./backend/agents/guidance/graph.py:guidance_graph"
+  },
+  "env": ".env.local"
+}
