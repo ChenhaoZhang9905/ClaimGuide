@@ -396,6 +396,9 @@ docker compose ps
 QA 的 SSE 接口直连 `http://localhost:8000`，不经过 Vite proxy，属于正常设计。
 
 ---
+后续会继续完善
+
+---
 
 ## 说明
 
